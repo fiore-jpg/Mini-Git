@@ -46,7 +46,7 @@ Modelo de datos:
 - Commit: id, mensaje, archivoModificado, indiceMatriz, posicionX, posicionY, lista de padres
 - Branch: nombre, ultimoCommit
 - Repositorio: lista de commits, lista de ramas, ramaActual, matriz de adyacencia (20x20)
-- 
+
 Funcionalidades:
 1. Crear Commit: Crea un nuevo commit sobre una rama existente, vinculándolo a su commit padre.
 2. Crear Rama: Crea una nueva rama a partir de un commit existente.
