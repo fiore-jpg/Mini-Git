@@ -53,7 +53,7 @@ Funcionalidades:
 3. Merge: Fusiona dos ramas en un commit con dos padres. Detecta conflictos si ambas ramas modifican el mismo archivo.
 4. Grafo de commits: Visualización gráfica del historial como un grafo dirigido con flechas.
 5. Matriz de adyacencia: Representacion matricial de las relaciones padre-hijo entre commits.
-6. Info de commit: Al hacer clic en un commit se muestra su archivo modificado y descripción detallada.
+6. Información de commit: Al hacer clic en un commit se muestra su archivo modificado y descripción detallada.
 
 Algoritmos
 - BFS (Breadth-First Search): Usado en la clase RecorridoGrafos para recorrer el grafo de commits desde un punto hacia sus padres.
