@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔀 MiniGit
+# MiniGit
 
 ### Simulador Visual de Operaciones Git con Grafos
 
@@ -15,7 +15,7 @@
 </div>
 
 
-## ✨ Características
+## Características
 
 | Característica | Descripción |
 |----------------|-------------|
@@ -30,7 +30,7 @@
 
 ---
 
-## 🔧 Requisitos Previos
+## Requisitos Previos
 
 Para compilar y ejecutar este proyecto necesitarás tener instalado:
 
@@ -41,12 +41,12 @@ Para compilar y ejecutar este proyecto necesitarás tener instalado:
 
 ---
 
-## 📦 Instalación
+## Instalación
 
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/TU_USUARIO/Mini-Git.git
+git clone https://github.com/fiore-jpg/Mini-Git.git
 cd Mini-Git
 ```
 
@@ -69,7 +69,7 @@ mvn exec:java
 
 ---
 
-## ▶️ Ejecución Rápida
+## Ejecución Rápida
 
 Si solo quieres compilar y ejecutar en un solo comando:
 
@@ -79,7 +79,7 @@ mvn clean compile exec:java
 
 ---
 
-## 📖 Uso
+## Uso
 
 ### Interfaz Principal
 
@@ -121,7 +121,7 @@ Commits iniciales:
 
 ---
 
-## 🏗️ Arquitectura del Proyecto
+## Arquitectura del Proyecto
 
 El proyecto sigue el patrón **MVC (Modelo-Vista-Controlador)**:
 
@@ -202,7 +202,7 @@ Mini-Git/
 
 ---
 
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 | Tecnología | Uso |
 |------------|-----|
@@ -214,7 +214,7 @@ Mini-Git/
 
 ---
 
-## 📊 Modelo de Datos
+## Modelo de Datos
 
 ### Commit
 | Campo | Tipo | Descripción |
@@ -241,7 +241,7 @@ Mini-Git/
 
 ---
 
-## 🎮 Datos de Ejemplo
+## Datos de Ejemplo
 
 Al iniciar la aplicación, se carga un repositorio con la siguiente estructura:
 
